@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    height: 30px;
+    background-color: #000000;
+    text-align: center;
+}
+
+body {
+    background-color: rgba(221, 215, 215, 0.568);
+}
+
+ .div1 {
+    text-align: center;
+    background-color: #a0a0a1;
+    height: 50px;
+    color: rgb(252, 252, 252);
+
+ }
+
+ div {
+    color: rgb(27, 27, 27);
+    
+    margin-left: 30%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    border-radius: 10%;
+ }
+
+ div img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+ }
+
+ .div2 {
+    padding-right: 30%;
+ }
